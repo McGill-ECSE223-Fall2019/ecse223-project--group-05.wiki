@@ -6,9 +6,7 @@ Welcome to the ecse223-project--group-05 wiki!
 
 # Deliverable 1: Domain Model
 
-[Quoridor Application Domain Model] ![final_domainModel](https://user-images.githubusercontent.com/25388214/65839837-11755f80-e2df-11e9-81dd-354c7596bbf0.png)
-
-1. **insert image of Domain Model Diagram**
+![final_domainModel](https://user-images.githubusercontent.com/25388214/65839837-11755f80-e2df-11e9-81dd-354c7596bbf0.png)
 
 2. Describe the model
    * Structure of model
