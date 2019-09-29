@@ -29,8 +29,9 @@ This is the model representing the principal elements of the Quoridor game. It i
       * First one tells us how many walls are used
       * Second one tells us how many walls are available
       * The association with Pawn makes it Pawn specific and prevents over use of the walls
+      * Wall doesn't have to know who it belongs so directed right? or next line??
 
-   * Wall has a directed association to Pawn for ownership
+   * Wall has a directed association to Pawn for ownership (is this needed)?
 
    * Pawn and Wall are inheriting from GameItem
       * GameItem is an abstract class used for Step to know which move does the player make: they placed a wall or jumped to a different tile
@@ -40,11 +41,12 @@ This is the model representing the principal elements of the Quoridor game. It i
    * Step has a self association
       * This allows us to keep track of the previous and the next move while being able to not have a prev or next to prevent infinite loops
 
-   * Step has 2 directed associations with Tile
-      * 
+   * Step has 2 directed associations with Tile to allow difference in functionality
+      * First, for moving the pawn, we need to know the current position and the destination
+      * Second, for the placement of walls, the orientation will tell us which 2 tiles the wall interacts with
 
    * Pawn, Tile, Wall and Step all have a composition with Game
-      * These classes cannot exist(have no use?) without Game
+      * These classes cannot exist(have no use)? without Game
 
    * Enumeration for the color of the Pawn used to distinguish between the 2 players
 
