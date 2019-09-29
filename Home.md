@@ -46,6 +46,8 @@ This is the model representing the principal elements of the Quoridor game. It i
    * Pawn, Tile, Wall and Step all have a composition with Game
       * These classes cannot exist(have no use)? without Game
 
+   * Composition associations are used between all parts of the system to ensure that the deletion of requisite components causes the destruction of following components. In particular, User instancess are existentially independent from the other parts of the system except for the QuoridorSystem, where the context of a QuoridorSystem is necessary for having a database of users for this system; Game instances are dependent on having the QuoridorSystem to host them and therefore are destroyed when their QuoridorSystem is; and instances of Tile, Pawn, Wall, and Step are all in-game entities whose existences only make sense with the contextual environment of a unique game and must therefore be handled as a single, insperable set of data that is instantiated together and destroyed together.
+
    * Enumeration for the color of the Pawn used to distinguish between the 2 players
 
    * Enumeration for the state of the Game to know if the game is completed
