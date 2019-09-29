@@ -1,6 +1,23 @@
+
 Welcome to the ecse223-project--group-05 wiki!
+
+# Requirements for Deliverable 1 Wiki:
+"The domain model must show all the concepts their attributes, and their relationships in a **UML Class Diagram** documented in the wiki of your github repository using the Markdown language"
 
 # Deliverable 1: Domain Model
 
 [Quoridor Application Domain Model] (URL of the domain model)
+
+1. **insert image of Domain Model Diagram**
+
+2. Describe the model
+   * Structure of model
+      * A good domain model is a powerful tool that sets limitations/structure to a project's code
+      * We used a hierarchical structure to take advantage of that
+
+   * Actually going through the model
+      * Start from the container class, go down from there
+      * Describe why things are connected the way they are/ how that makes our model elegant and desirable 
+
+
 
