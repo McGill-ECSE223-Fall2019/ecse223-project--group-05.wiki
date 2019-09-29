@@ -1,6 +1,6 @@
 ECSE 223 Fall 2019, team 05  
 
-Edwin Pan, Alex Masciotra, Thomas Phillipon, Matthias Arabian, David Deng, Daniel ?
+Edwin Pan, Alex Masciotra, Thomas Phillipon, Matthias Arabian, David Deng, Daniel Wu
 
 
 # Requirements for Deliverable 1 Wiki:
@@ -15,14 +15,9 @@ This is the model representing the principal elements of the Quoridor game. It i
    * Structure of model
       * A good domain model is a powerful tool that sets limitations/structure to a project's code
       * We used a hierarchical structure to take advantage of that
-      * Split into user and game
 
-
-   * Actually going through the model
-      * Start from the container class, go down from there
-      * Describe why things are connected the way they are/ how that makes our model elegant and desirable
-       *QuoridorSystem is the top of the composition hierarchy. It acts as a container of the different games played and the different user credential stored. 
-	*The User class represent a single user with its username and password.
+   *QuoridorSystem is the top of the composition hierarchy. It acts as a container of the different games played and the different user credential stored. 
+   *The User class represent a single user with its username and password.
       * The Model is split between User and Game which both have a composition to main class QuoridorSystem
    * User is used to know who is playing the game and has an association with Pawn
       * User can have multiple pawns, meaning they can be a part of distinct games
