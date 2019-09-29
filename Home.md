@@ -1,5 +1,6 @@
-ECSE 223 Fall 2019, team 05
-*Edwin Pan, Alex Masciotra, Thomas Phillipon, Matthias Arabian, David Deng, Daniel ?
+ECSE 223 Fall 2019, team 05  
+
+Edwin Pan, Alex Masciotra, Thomas Phillipon, Matthias Arabian, David Deng, Daniel ?
 
 
 # Requirements for Deliverable 1 Wiki:
