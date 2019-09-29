@@ -27,10 +27,7 @@ This is the model representing the principal elements of the Quoridor game. It i
    * Pawn has 2 directed associations to Wall
       * First one tells us how many walls are used
       * Second one tells us how many walls are available
-      * The association with Pawn makes it Pawn specific and prevents over use of the walls
-      * Wall doesn't have to know who it belongs so directed right? or next line??
-
-   * Wall has a directed association to Pawn for ownership (is this needed)?
+      * These associations are meant to use the same 10 walls from the start of the application to the end. The use of these two associations replaces the need for a boolean or enumeration in the wall to indicate whether or not the wall is in use on the board, as walls that have been placed onto the board are moved from the wallsKept set to the wallsUsed set of the same player (in this case Pawn). This also means that the sets of these two associations form a constant set space, and that they are also exclusive of each other.
 
    * Pawn and Wall are inheriting from GameItem
       * GameItem is an abstract class used for Step to know which move does the player make: they placed a wall or jumped to a different tile
