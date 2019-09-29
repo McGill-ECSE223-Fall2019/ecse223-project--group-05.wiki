@@ -36,6 +36,7 @@ This is the model representing the principal elements of the Quoridor game. It i
       * GameItem is an abstract class used for Step to know which move does the player make: they placed a wall or jumped to a different tile
 
    * Wall has an association with Tile to know where the wall is
+      * The tile recorded would be the leftmost or topmost tile that the wall is connected to, with the orientation noted through the Orientation enumeration in this Wall class. 
       * _Sidenote: The direct use of a Tile association as the means to locate the wall was not the original plan, but has been chosen due to limitations of Umple. The original plan was to create self associations of the Tile class that would link 2-4 adjacent Tile instances together, and to use these self associations to produce association classes which would then be able to link to at most one wall at a time. The idea was that each wall would only be able to link to two of these association classes that were adjacent to each other, and to be able to record the location of walls not through Tile, but through the association classes between tiles, just as walls were literally meant to fit between walls in the game._
 
    * Step has a self association
