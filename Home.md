@@ -16,13 +16,13 @@ This is the model representing the principal elements of the Quoridor game. It i
       * A good domain model is a powerful tool that sets limitations/structure to a project's code
       * We used a hierarchical structure to take advantage of that
 
-   *QuoridorSystem is the top of the composition hierarchy. It acts as a container of the different games played and the different user credential stored. 
-   *The User class represent a single user with its username and password.
-      * The Model is split between User and Game which both have a composition to main class QuoridorSystem
-   * User is used to know who is playing the game and has an association with Pawn
+   * QuoridorSystem is the top of the composition hierarchy. It acts as a container of the different games played and the different user credential stored. 
+   * The User class represent a single user with its username and password.
+      * The User class is used to know who is playing the game and has an association with Pawn
       * User can have multiple pawns, meaning they can be a part of distinct games
       * This allows for the User to be able to be on the right side of the game when loading.
-   * Pawn is only associated to 1 Tile and a Tile has a 0..1 association with Pawn
+
+   * The Pawn class is associated to 1 Tile and a Tile has a 0 or 1 association with Pawn
       * This ensures that there can only be a single Pawn per Tile and the 0 makes it so that we can also just have an empty Tile
       * would've like to have it also prevent overlapping of walls
    * Pawn has 2 directed associations to Wall
