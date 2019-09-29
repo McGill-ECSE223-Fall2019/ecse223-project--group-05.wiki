@@ -28,7 +28,7 @@ This is the model representing the principal elements of the Quoridor game. It i
    * Pawn has 2 directed associations to Wall
       * First one tells us how many walls are used
       * Second one tells us how many walls are available
-      * The association with Pawn makes it Pawn specific and prevent over use of the walls
+      * The association with Pawn makes it Pawn specific and prevents over use of the walls
       * Wall doesn't have to know who it belongs so directed right? or next line??
    * Wall has a directed association to Pawn for ownership
    * Pawn and Wall are inheriting from GameItem
@@ -39,7 +39,7 @@ This is the model representing the principal elements of the Quoridor game. It i
    * Step has 2 directed associations with Tile?
    * Pawn, Tile, Wall and Step all have a composition with Game
       * These classes cannot exist without Game
-   * Enumeration for the color of the Pawn used to distinct between the 2 players
+   * Enumeration for the color of the Pawn used to distinguish between the 2 players
    * Enumeration for the state of the Game to know if the game is completed
    * Enumeration for orientation of Wall
    * Enumeration for type of Step to know which step was made, wall or move
