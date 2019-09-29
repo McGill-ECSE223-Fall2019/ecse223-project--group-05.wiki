@@ -21,5 +21,8 @@ Welcome to the ecse223-project--group-05 wiki!
       * Start from the container class, go down from there
       * Describe why things are connected the way they are/ how that makes our model elegant and desirable
 
-
+   * The Model is split between User and Game.
+   * The User 
+   * Tile ensures uniqueness between tile and a pawn, so that there is no overlapping of the pawns, would've like to have it also prevent overlapping of walls
+   * 
 
