@@ -10,7 +10,7 @@ Edwin Pan, Alex Masciotra, Thomas Phillipon, Matthias Arabian, David Deng, Danie
 
 ![final_domainModel](https://user-images.githubusercontent.com/25388214/65839837-11755f80-e2df-11e9-81dd-354c7596bbf0.png)
 
-2. Describe the model
+2. Describe the model  
 This is the model representing the principal elements of the Quoridor game. It is composed of eight classes, one of which is abstract. 
    * Structure of model
       * A good domain model is a powerful tool that sets limitations/structure to a project's code
