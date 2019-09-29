@@ -14,7 +14,8 @@ Welcome to the ecse223-project--group-05 wiki!
    * Structure of model
       * A good domain model is a powerful tool that sets limitations/structure to a project's code
       * We used a hierarchical structure to take advantage of that
-*asdasd
+      * Split into user and game
+
 
    * Actually going through the model
       * Start from the container class, go down from there
