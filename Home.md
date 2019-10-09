@@ -1,1 +1,9 @@
-Welcome to the ecse223-project--group-05 wiki!
+# ECSE 223 Fall 2019 Team 5  🎲 
+## Team Members
+
+- Edwin Pan 
+- Alex Masciotra
+- Thomas Phillipon
+- Matthias Arabian
+- David Deng 
+- Daniel Wu
