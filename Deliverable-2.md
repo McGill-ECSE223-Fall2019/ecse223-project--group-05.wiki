@@ -16,15 +16,19 @@ A total of 12 features were included in this deliverable. We had to assign 2 fea
 
 # UI Mock-up
 We used paint.net to design the UI mock-up. Keep in mind that it is a preliminary design, therefore, some changes are likely to be made as we will be implementing the UI. We will walk you through all 12 features in the next sections. 
-## Home page 
+## 1. Home page 
 ![HomePage](https://user-images.githubusercontent.com/25388214/66538371-0c3fbe00-eaf2-11e9-9494-a5d73f9d1c7b.PNG)
-## Create a New Game
+The home page of the Quoridor game is fairly simple. It gives a user the option of either starting a new game or loading a previously saved game. 
+## 2.1 Create a New Game
 ![NewGamePage](https://user-images.githubusercontent.com/25388214/66538379-1d88ca80-eaf2-11e9-9831-3d79c6258a04.PNG)
-## Game Session Page
-![GameSessionPage](https://user-images.githubusercontent.com/25388214/66538394-2c6f7d00-eaf2-11e9-925d-affe26842535.PNG)
-## Load Game Page
+## 2.2 Load Game Page
 ![LoadGamePage](https://user-images.githubusercontent.com/25388214/66538408-3beec600-eaf2-11e9-9482-8e4169af5a62.PNG)
-## Extras
+## 3. Game Session Page
+![GameSessionPage](https://user-images.githubusercontent.com/25388214/66538394-2c6f7d00-eaf2-11e9-925d-affe26842535.PNG)
+## 4. Extras
+### Rules
 ![RulesPage](https://user-images.githubusercontent.com/25388214/66538445-52951d00-eaf2-11e9-9889-67b51ebac1b6.PNG)
+### Opponent Type 
 ![GameType](https://user-images.githubusercontent.com/25388214/66538950-6d689100-eaf4-11e9-9976-ebe8a038fab2.PNG)
+### Select Host Session
 ![VsHost](https://user-images.githubusercontent.com/25388214/66538959-70fc1800-eaf4-11e9-933d-bfdd8fc6af6c.PNG)
