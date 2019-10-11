@@ -33,7 +33,7 @@ This is the main page of the Quoridor game. It is displayed upon clicking on the
 In this example, it is black player's turn and he wants to place a wall on the board. He is moving the wall over the board and wants to drop it at the position shown above. Since the position is valid, the message *Valid Move!!* is displayed on the left side of the screen. The black player can then release the right-click to drop the wall and complete its move. 
 ## 5. Example of Invalid Move
 ![InvalidMovePNG](https://user-images.githubusercontent.com/25388214/66680350-5fbf2280-ec3e-11e9-9059-aaa91198433a.PNG)
-In this example, it is black player's turn and he wants to place a wall on the board. However, the white player dropped a wall on the board during the previous turn. Therefore, when the black player hovers his wall over the previously placed white wall, the message *Invalid Move* is displayed on the screen. It means the black player cannot drop his wall at that location, he needs to move is elsewhere in order to complete his move. 
+In this example, it is black player's turn and he wants to place a wall on the board. However, the white player dropped a wall on the board during the previous turn. Therefore, when the black player hovers his wall over the previously placed white wall, the message *Invalid Move* is displayed on the screen. It means the black player cannot drop his wall at that location, he needs to move it elsewhere in order to complete his move. 
 ## 6. Extras
 This section of the report highlights the extra feature that we would like to implement for the Quoridor game. 
 ### 6.1 Rules
