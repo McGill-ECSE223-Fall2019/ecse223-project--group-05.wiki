@@ -28,13 +28,17 @@ This page shows up when a user press on the *Load game* button of the home page.
 ## 3. Game Session Page
 ![GameSessionPage](https://user-images.githubusercontent.com/25388214/66538394-2c6f7d00-eaf2-11e9-925d-affe26842535.PNG)
 This is the main page of the Quoridor game. It is displayed upon clicking on the *Start Game* button on the *Create a new game* page. The player to move (Black player in this case) can right-click on one of his walls to grab it. It corresponds to the **Grab wall** feature. The player can move the wall over the board by moving the mouse while maintaining the right click. It corresponds to the **Move wall** feature. While moving the wall over the board, the user can press the "r" key to rotate it.It corresponds the the **Rotate wall** feature. While moving the wall over the board, the user will be prompted with a message saying if the current wall position is valid or not. It corresponds to the **Validate position** feature. If the position is valid, the user ca release the right-click to drop the wall on the board. It corresponds to the **Drop wall** feature. Upon dropping the wall, the players clock will stop and the next player's clock will run. The game session page will also be updated to show that it is the other player's turn. It corresponds to the feature **Switch player**. Finally, the *save game* button on the top right hand corner allows a user to save the state of the game so that he can continue later at the same exact stage. It corresponds to the **Save position** feature.
-## 4. Extras
+## 4. Example of Valid Move
+![ValidMove](https://user-images.githubusercontent.com/25388214/66680347-5df55f00-ec3e-11e9-8e3a-500d27346b02.PNG)
+## 5. Example of Invalid Move
+![InvalidMovePNG](https://user-images.githubusercontent.com/25388214/66680350-5fbf2280-ec3e-11e9-9059-aaa91198433a.PNG)
+## 6. Extras
 This section of the report highlights the extra feature that we would like to implement for the Quoridor game. 
-### Rules
+### 6.1 Rules
 ![RulesPage](https://user-images.githubusercontent.com/25388214/66538445-52951d00-eaf2-11e9-9889-67b51ebac1b6.PNG)
 This feature would allow a user that might not know how to play the game to have access to the game rules. The game rules would be displayed when clicking on the *rules* button of the top bar menu. 
-### Opponent Type 
+### 6.2 Opponent Type 
 ![GameType](https://user-images.githubusercontent.com/25388214/66538950-6d689100-eaf4-11e9-9976-ebe8a038fab2.PNG)
 
-### Select Host Session
+### 6.3 Select Host Session
 ![VsHost](https://user-images.githubusercontent.com/25388214/66538959-70fc1800-eaf4-11e9-933d-bfdd8fc6af6c.PNG)
