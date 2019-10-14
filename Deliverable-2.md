@@ -11,7 +11,7 @@ A total of 12 features were included in this deliverable. We had to assign 2 fea
 | Edwin Pan          | Switch Player, Save Position           |
 | Matthias Arabian   | Load Position, Rotate Wall             |
 | Daniel Wu          | start a New Game, Validate Position    |
-| Zhiyun Deng        | Move wall, Set Total Thinking Time     |
+| Zhiyun (David) Deng        | Move wall, Set Total Thinking Time     |
 | Thomas Philippon   | Initialize board, Grab Wall            |
 
 # UI Mock-up
