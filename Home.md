@@ -3,7 +3,7 @@
 
 - Edwin Pan 
 - Alex Masciotra
-- Thomas Phillipon
+- Thomas Philippon
 - Matthias Arabian
 - David Deng 
 - Daniel Wu
