@@ -1,5 +1,8 @@
 ## Requirements for Deliverable 2 
 
-- Implementation of the quoridor features 
-- Mapping of the Gherkins scenarios
-- Statement of work distribution
+1. Implementation of the Quoridor features 
+2. Mapping of the Gherkins scenarios
+3. Statement of work distribution
+
+## User Interface Overview
+
