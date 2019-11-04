@@ -23,4 +23,4 @@ We made use of JavaFx to make our GUI on Java version 11.
 
 ### 1. Home page
 
-<Home page picture>
+*Home page picture*
