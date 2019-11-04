@@ -20,6 +20,8 @@ Some changes were made to the assignment of features. Here is the new list:
 ## User Interface Overview
 
 We made use of JavaFx to make our GUI on Java version 11.
+Java 11 must be installed in order to run the application.
+To Run the application, the command GRADLE RUN will start the app
 
 ### 1. Home page
 
