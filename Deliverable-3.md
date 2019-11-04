@@ -1,4 +1,4 @@
-## Requirements for Deliverable 2 
+## Requirements for Deliverable 3
 
 1. Implementation of the Quoridor features 
 2. Mapping of the Gherkins scenarios
