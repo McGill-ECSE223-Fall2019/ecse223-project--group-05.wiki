@@ -4,5 +4,13 @@
 2. Mapping of the Gherkins scenarios
 3. Statement of work distribution
 
+| Name               | Assigned Features                      |
+| -------------------|:--------------------------------------:|
+| Alex Masciotra     | Drop Wall, Provide or Select User Name |
+| Edwin Pan          | Load Position, Save Position           |
+| Matthias Arabian   | Switch Player, Rotate Wall             |
+| Daniel Wu          | start a New Game, Validate Position    |
+| Zhiyun (David) Deng        | Move wall, Set Total Thinking Time     |
+| Thomas Philippon   | Initialize board, Grab Wall            |
 ## User Interface Overview
 
