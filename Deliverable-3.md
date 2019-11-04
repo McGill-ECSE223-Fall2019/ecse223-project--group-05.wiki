@@ -66,6 +66,8 @@ This shows what happens when an invalid move happens. These correspond to the fe
 
 This shows the rules for the Quoridor game.
 
-### 6.2 Opponent Type
+### 6.2 Opponent Type page
 
 *Opponent selection page*
+
+This page allows the user to choose between playing on the same computer or against someone on a different computer. For now only playing on the same computer is implemented.
