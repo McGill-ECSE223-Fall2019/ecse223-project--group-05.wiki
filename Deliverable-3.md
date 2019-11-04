@@ -7,6 +7,7 @@
 ## Individual Tasks
 
 Some changes were made to the assignment of features. Here is the new list:
+
 | Name               | Assigned Features                      |
 | -------------------|:--------------------------------------:|
 | Alex Masciotra     | Drop Wall, Provide or Select User Name |
