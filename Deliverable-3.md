@@ -4,8 +4,9 @@
 2. Mapping of the Gherkins scenarios
 3. Statement of work distribution
 
-# Individual Tasks
+## Individual Tasks
 
+Some changes were made to the assignment of features. Here is the new list:
 | Name               | Assigned Features                      |
 | -------------------|:--------------------------------------:|
 | Alex Masciotra     | Drop Wall, Provide or Select User Name |
@@ -14,5 +15,7 @@
 | Daniel Wu          | start a New Game, Validate Position    |
 | Zhiyun (David) Deng        | Move wall, Set Total Thinking Time     |
 | Thomas Philippon   | Initialize board, Grab Wall            |
+
 ## User Interface Overview
 
+We use JavaFx to make our GUI on Java version 11.
