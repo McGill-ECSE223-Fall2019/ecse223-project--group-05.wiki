@@ -4,6 +4,8 @@
 2. Mapping of the Gherkins scenarios
 3. Statement of work distribution
 
+# Individual Tasks
+
 | Name               | Assigned Features                      |
 | -------------------|:--------------------------------------:|
 | Alex Masciotra     | Drop Wall, Provide or Select User Name |
