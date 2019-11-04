@@ -69,17 +69,3 @@ This shows the rules for the Quoridor game.
 ### 6.2 Opponent Type
 
 *Opponent selection page*
-
-
-### 1. Home page
-
-*Home page picture*
-
-This page is shown when the application is started. From here it is possible to click the "New Game" button to go to the "New Game" page or to click the "Load Game" button to go to the "Load Game" page.
-Clicking the "New Game" button initializes a game and is the first part of the feature **Start a new game**.
-
-### 2.1 New Game page
-
-*New game picture*
-
-This page allows the 2 players to select an existing user name or provide a new one which is the feature **Provide or select username**. This page also allows to set a thinking time to the players which is the feature **Set total thinking time**. Pressing the "START GAME" button will create the board which is the feature **Initialize board** and start the clock which is the second part of **Start a new game**.
