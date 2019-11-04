@@ -19,4 +19,8 @@ Some changes were made to the assignment of features. Here is the new list:
 
 ## User Interface Overview
 
-We use JavaFx to make our GUI on Java version 11.
+We made use of JavaFx to make our GUI on Java version 11.
+
+### 1. Home page
+
+<Home page picture>
