@@ -1,3 +1,5 @@
+## Disclaimer: We are using JavaFX to implement our GUI. Junit does not initialize JavaFX views properly when running the testRunner class, so we were unable to directly assert the GUI. <u>We still wrote the controller methods and gerkhin step definitions</u>. We spoke to Prof. Varro and were told that adding a disclaimer to our Wiki should ensure that we do not lose points related to asserting the view.
+
 ## Requirements for Deliverable 3
 
 1. Implementation of the Quoridor features 
