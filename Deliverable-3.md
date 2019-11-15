@@ -19,11 +19,31 @@ Some changes were made to the assignment of features. Here is the new list:
 | Zhiyun (David) Deng        | Move wall, Set Total Thinking Time     |
 | Thomas Philippon   | Initialize board, Grab Wall            |
 
-## User Interface Overview
+## Development and runtime environment setup
+
+### Development environment
+
+TODO
+
 
 We made use of JavaFx to make our GUI on Java version 11.
 Java 11 must be installed in order to run the application.
 To Run the application, the command GRADLE RUN will start the app
+
+
+### Runtime environment
+
+. Install Java 11 ... TODO
+
+. To run the application, execute
+
+```bash
+./gradlew run
+```
+
+from the command line.
+
+## User Interface Overview
 
 ### 1. Home page
 
