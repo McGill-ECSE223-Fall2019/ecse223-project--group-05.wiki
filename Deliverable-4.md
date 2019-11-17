@@ -88,7 +88,40 @@ jump(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 6 
 ```
 N:
 ```
-
+move(MoveDirection dir) [dir == MoveDirection.North && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && isLegalJump(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.North && isLegalJump(dir)]
+```
+O: 
+```
+move(MoveDirection dir) [dir == MoveDirection.North && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && isLegalJump(dir)]
+```
+P:
+```
+move(MoveDirection dir) [dir == MoveDirection.South && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
+```
+Q: 
+```
+move(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() >= 4 && isLegalStep(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() >= 5 && isLegalJump(dir)]
+ move(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() <= 6 && isLegalStep(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() <= 5 && isLegalJump(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && getCurrentPawnRow() >= 4 && isLegalJump(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && getCurrentPawnRow() <= 6 && isLegalJump(dir)]
+```
+R: 
+```
+move(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() == 3 && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && getCurrentPawnRow() == 3 && isLegalJump(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() == 4 && isLegalJump(dir)]
+```
+S: 
+```
+move(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 7 && isLegalStep(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 6 && isLegalJump(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && getCurrentPawnRow() == 7 && isLegalJump(dir)]
 ```
 #### ColumnState
 ## Description of the State Machine 
