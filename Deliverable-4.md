@@ -124,93 +124,93 @@ jump(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 6 
 jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && getCurrentPawnRow() == 7 && isLegalJump(dir)]
 ```
 #### ColumnState
-1:  
+1: 
 There is no guard on this transition because for both pawns the initial state is always _BetweenWestEastBorders_  
-2:  
+2: OnWestBorder -> BetweenWestEastBorders
 ```
 jump(MoveDirection dir) [dir == MoveDirection.East && isLegalJump(dir)]
 ```
-3:  
+3: NearWestBorder -> BetweenWestEastBorders
 ```
 move(MoveDirection dir) [dir == MoveDirection.East && isLegalStep(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.East && isLegalJump(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && isLegalJump(dir)]
 ```
-4:  
+4: BetweenWestEastBorders -> NearEastBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() == 7 && isLegalStep(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() == 6 && isLegalJump(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && getCurrentPawnColumn() == 7 && isLegalJump(dir)]
 ```
-5:  
+5: BetweenWestEastBorders -> OnEastBorder
 ```
 jump(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() == 7 && isLegalJump(dir)]
 ```
-6:  
+6: BetweenWestEastBorders -> OnWestBorder
 ```
 jump(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() == 3 && isLegalJump(dir)]
 ```
-7: 
+7: BetweenWestEastBorders -> NearWestBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() == 3 && isLegalStep(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() == 4 && isLegalJump(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && getCurrentPawnColumn() == 3 && isLegalJump(dir)]
 ``` 
-8:  
+8: NearEastBorder -> BetweenWestEastBorders 
 ```
 move(MoveDirection dir) [dir == MoveDirection.West && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.West && isLegalJump(dir)]
 ```
-9:  
+9: OnEastBorder -> BetweenWestEastBorders 
 ```
 jump(MoveDirection dir) [dir == MoveDirection.West && isLegalJump(dir)] 
 ```
-10:  
+10: OnWestBorder -> NearWestBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.East && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && isLegalJump(dir)]
 ```
-11:  
+11: NearWestBorder -> OnWestBorder 
 ```
 move(MoveDirection dir) [dir == MoveDirection.West && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
 ```
-12:  
+12: NearWestBorder -> BetweenWestEastBorders 
 ```
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && isLegalJump(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.East && isLegalJump(dir)] 
 move(MoveDirection dir) [dir == MoveDirection.East && isLegalStep(dir)]
 ```
-13:  
+13:  BetweenWestEastBorders -> NearWestBorder 
 ```
 move(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() == 3 && isLegalStep(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() == 4 && isLegalJump(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && getCurrentPawnColumn() == 3 && isLegalJump(dir)]
 ```
-14:  
+14: BetweenWestEastBorders -> NearEastBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() == 7 && isLegalStep(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() == 6 && isLegalJump(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && getCurrentPawnColumn() == 7 && isLegalJump(dir)]
 ```
-15:  
+15: NearEastBorder -> BetweenWestEastBorders 
 ```
 move(MoveDirection dir) [dir == MoveDirection.West && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.West && isLegalJump(dir)]
 ```
-16:  
+16: NearEastBorder -> OnEastBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.East && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && isLegalJump(dir)]
 ```
-17:  
+17: OnEastBorder -> NearEastBorder 
 ```
 move(MoveDirection dir) [dir == MoveDirection.West && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
 ```
-18:  
+18: BetweenWestEastBorders -> BetweenWestEastBorders 
 ```
 jump(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() <= 5 && isLegalJump(dir)]
 move(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() <= 6 && isLegalStep(dir)]
