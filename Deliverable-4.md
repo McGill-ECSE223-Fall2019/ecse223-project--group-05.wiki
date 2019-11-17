@@ -22,87 +22,87 @@ from the command line.
 We designed a parallel state machine to combine the concurrent perspective of a move along a row and a move along a column. The two orthogonal regions are RowState and ColumnState. Due to the large number of guards per transition, we decided to label every transition with a letter or number. The transitions in the RowState region are labeled with letters and the transitions in the ColumnState region with numbers. The legend for the guards is shown below. 
 ### Legend 
 #### RowState
-A:  
+A: InitialVerticalState -> OnNorthBorder
 ```
 entry [ playerIsBlack() ]
 ```  
-B:  
+B: InitialVerticalState -> OnSouthBorder
 ```
 entry [ playerIsWhite() ]
 ```
-C:  
+C: OnNorthBorder -> BetweenNorthSouthBorder
 ```
 jump(MoveDirection dir) [dir == MoveDirection.South && isLegalJump(dir)] 
 ```
-D:  
+D: NearNorthBorder -> BetweenNorthSouthBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.South && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.South && isLegalJump(dir)]
 ``` 
-E:   
+E: BetweenNorthSouthBorder -> OnSouthBorder
 ```
 jump(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 7 && isLegalJump(dir)]
 ```
-F:   
+F: BetweenNorthSouthBorder -> OnNorthBorder
 ```
 jump(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() == 3 && isLegalJump(dir)]
 ```
-G:   
+G: OnSouthBorder -> BetweenNorthSouthBorder
 ```
 jump(MoveDirection dir) [dir == MoveDirection.North && isLegalJump(dir)] 
 ```
-H: 
+H: NearSouthBorder -> BetweenNorthSouthBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.North && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && isLegalJump(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.North && isLegalJump(dir)]
 ```
-I: 
+I: OnNorthBorder -> NearNorthBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.South && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
 ```
-J: 
+J: NearNorthBorder -> OnNorthBorder 
 ```
 move(MoveDirection dir) [dir == MoveDirection.North && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && isLegalJump(dir)]
 ```
-K:
+K: NearNorthBorder -> BetweenNorthSouthBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.South && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.South && isLegalJump(dir)]
 ```
-L:
+L: BetweenNorthSouthBorder -> NearNorthBorder 
 ```
 move(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() == 3 && isLegalStep(dir)] 
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && getCurrentPawnRow() == 3 && isLegalJump(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() == 4 && isLegalJump(dir)]
 ```
-M: 
+M: BetweenNorthSouthBorder -> NearSouthBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 7 && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && getCurrentPawnRow() == 7 && isLegalJump(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 6 && isLegalJump(dir)]
 ```
-N:
+N: NearSouthBorder -> BetweenNorthSouthBorder 
 ```
 move(MoveDirection dir) [dir == MoveDirection.North && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && isLegalJump(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.North && isLegalJump(dir)]
 ```
-O: 
+O: OnSouthBorder -> NearSouthBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.North && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && isLegalJump(dir)]
 ```
-P:
+P: NearSouthBorder -> OnSouthBorder 
 ```
 move(MoveDirection dir) [dir == MoveDirection.South && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
 ```
-Q: 
+Q: BetweenNorthSouthBorder -> BetweenNorthSouthBorder 
 ```
 move(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() >= 4 && isLegalStep(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() >= 5 && isLegalJump(dir)]
@@ -111,13 +111,13 @@ jump(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() <= 5 
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && getCurrentPawnRow() >= 4 && isLegalJump(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && getCurrentPawnRow() <= 6 && isLegalJump(dir)]
 ```
-R: 
+R: BetweenNorthSouthBorder -> NearNorthBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() == 3 && isLegalStep(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && getCurrentPawnRow() == 3 && isLegalJump(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() == 4 && isLegalJump(dir)]
 ```
-S: 
+S: BetweenNorthSouthBorder -> NearSouthBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 7 && isLegalStep(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 6 && isLegalJump(dir)]
