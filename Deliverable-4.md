@@ -189,10 +189,36 @@ jump(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() == 
 jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && getCurrentPawnColumn() == 3 && isLegalJump(dir)]
 ```
 14:  
+```
+move(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() == 7 && isLegalStep(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() == 6 && isLegalJump(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && getCurrentPawnColumn() == 7 && isLegalJump(dir)]
+```
 15:  
+```
+move(MoveDirection dir) [dir == MoveDirection.West && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.West && isLegalJump(dir)]
+```
 16:  
+```
+move(MoveDirection dir) [dir == MoveDirection.East && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && isLegalJump(dir)]
+```
 17:  
+```
+move(MoveDirection dir) [dir == MoveDirection.West && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
+```
 18:  
+```
+jump(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() <= 5 && isLegalJump(dir)]
+move(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() <= 6 && isLegalStep(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() >= 5 && isLegalJump(dir)]
+move(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() >= 4 && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && getCurrentPawnColumn() >= 4 && isLegalJump(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && getCurrentPawnColumn() <= 6 && isLegalJump(dir)]
+```
 ## Description of the State Machine 
 - Describe the behaviour of the state machine 
 - Document any extra method that we introduce for guards and actions 
