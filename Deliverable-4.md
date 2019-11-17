@@ -18,9 +18,79 @@ We made use of JavaFx to design the GUI. The Java SE Development Kit 11 has to b
 from the command line. 
 
 ## State Machine Model
+![Untitled Diagram (1)](https://user-images.githubusercontent.com/25388214/69014515-25d9ee00-0959-11ea-881d-5ba54d1e61f4.jpg)
+We designed a parallel state machine to combine the concurrent perspective of a move along a row and a move along a column. The two orthogonal regions are RowState and ColumnState. Due to the large number of guards per transition, we decided to label every transition with a letter or number. The transitions in the RowState region are labeled with letters and the transitions in the ColumnState region with numbers. The legend for the guards is shown below. 
+### Legend 
+#### RowState
+A:  
+```
+entry [ playerIsBlack() ]
+```  
+B:  
+```
+entry [ playerIsWhite() ]
+```
+C:  
+```
+jump(MoveDirection dir) [dir == MoveDirection.South && isLegalJump(dir)] 
+```
+D:  
+```
+move(MoveDirection dir) [dir == MoveDirection.South && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.South && isLegalJump(dir)]
+``` 
+E:   
+```
+jump(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 7 && isLegalJump(dir)]
+```
+F:   
+```
+jump(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() == 3 && isLegalJump(dir)]
+```
+G:   
+```
+jump(MoveDirection dir) [dir == MoveDirection.North && isLegalJump(dir)] 
+```
+H: 
+```
+move(MoveDirection dir) [dir == MoveDirection.North && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && isLegalJump(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.North && isLegalJump(dir)]
+```
+I: 
+```
+move(MoveDirection dir) [dir == MoveDirection.South && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
+```
+J: 
+```
+move(MoveDirection dir) [dir == MoveDirection.North && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && isLegalJump(dir)]
+```
+K:
+```
+move(MoveDirection dir) [dir == MoveDirection.South && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.South && isLegalJump(dir)]
+```
+L:
+```
+move(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() == 3 && isLegalStep(dir)] 
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && getCurrentPawnRow() == 3 && isLegalJump(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() == 4 && isLegalJump(dir)]
+```
+M: 
+```
+move(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 7 && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && getCurrentPawnRow() == 7 && isLegalJump(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 6 && isLegalJump(dir)]
+```
+N:
+```
 
-- Insert photo of the state machine here
-
+```
+#### ColumnState
 ## Description of the State Machine 
 - Describe the behaviour of the state machine 
 - Document any extra method that we introduce for guards and actions 
