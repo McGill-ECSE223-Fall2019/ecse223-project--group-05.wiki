@@ -19,7 +19,7 @@ from the command line.
 
 ## State Machine Model
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/25388214/69014515-25d9ee00-0959-11ea-881d-5ba54d1e61f4.jpg)
-We designed a parallel state machine to combine the concurrent perspective of a move along a row and a move along a column. The two orthogonal regions are RowState and ColumnState. Due to the large number of guards per transition, we decided to label every transition with a letter or number. The transitions in the RowState region are labeled with letters and the transitions in the ColumnState region with numbers. The legend for the guards is shown below. 
+We designed a parallel state machine to combine the concurrent perspective of a move along a row and a move along a column. The two orthogonal regions are RowState and ColumnState. Each pawn has its own state machine. Due to the large number of guards per transition, we decided to label every transition with a letter or number. The transitions in the RowState region are labeled with letters and the transitions in the ColumnState region with numbers. The legend for the guards is shown below. 
 ### Legend 
 #### RowState
 A: InitialVerticalState -> OnNorthBorder
