@@ -106,7 +106,7 @@ Q: BetweenNorthSouthBorder -> BetweenNorthSouthBorder
 ```
 move(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() >= 4 && isLegalStep(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.North && getCurrentPawnRow() >= 5 && isLegalJump(dir)]
- move(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() <= 6 && isLegalStep(dir)]
+move(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() <= 6 && isLegalStep(dir)]
 jump(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() <= 5 && isLegalJump(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.NorthWest) && getCurrentPawnRow() >= 4 && isLegalJump(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && getCurrentPawnRow() <= 6 && isLegalJump(dir)]
@@ -126,6 +126,7 @@ jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection
 #### ColumnState
 1: 
 There is no guard on this transition because for both pawns the initial state is always _BetweenWestEastBorders_  
+  
 2: OnWestBorder -> BetweenWestEastBorders
 ```
 jump(MoveDirection dir) [dir == MoveDirection.East && isLegalJump(dir)]
