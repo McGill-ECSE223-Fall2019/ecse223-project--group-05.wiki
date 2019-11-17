@@ -124,6 +124,75 @@ jump(MoveDirection dir) [dir == MoveDirection.South && getCurrentPawnRow() == 6 
 jump(MoveDirection dir) [(dir == MoveDirection.SouthEast || dir == MoveDirection.SouthWest) && getCurrentPawnRow() == 7 && isLegalJump(dir)]
 ```
 #### ColumnState
+1:  
+There is no guard on this transition because for both pawns the initial state is always _BetweenWestEastBorders_  
+2:  
+```
+jump(MoveDirection dir) [dir == MoveDirection.East && isLegalJump(dir)]
+```
+3:  
+```
+move(MoveDirection dir) [dir == MoveDirection.East && isLegalStep(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.East && isLegalJump(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && isLegalJump(dir)]
+```
+4:  
+```
+move(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() == 7 && isLegalStep(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() == 6 && isLegalJump(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && getCurrentPawnColumn() == 7 && isLegalJump(dir)]
+```
+5:  
+```
+jump(MoveDirection dir) [dir == MoveDirection.East && getCurrentPawnColumn() == 7 && isLegalJump(dir)]
+```
+6:  
+```
+jump(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() == 3 && isLegalJump(dir)]
+```
+7: 
+```
+move(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() == 3 && isLegalStep(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() == 4 && isLegalJump(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && getCurrentPawnColumn() == 3 && isLegalJump(dir)]
+``` 
+8:  
+```
+move(MoveDirection dir) [dir == MoveDirection.West && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.West && isLegalJump(dir)]
+```
+9:  
+```
+jump(MoveDirection dir) [dir == MoveDirection.West && isLegalJump(dir)] 
+```
+10:  
+```
+move(MoveDirection dir) [dir == MoveDirection.East && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && isLegalJump(dir)]
+```
+11:  
+```
+move(MoveDirection dir) [dir == MoveDirection.West && isLegalStep(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && isLegalJump(dir)]
+```
+12:  
+```
+jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && isLegalJump(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.East && isLegalJump(dir)] 
+move(MoveDirection dir) [dir == MoveDirection.East && isLegalStep(dir)]
+```
+13:  
+```
+move(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() == 3 && isLegalStep(dir)]
+jump(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() == 4 && isLegalJump(dir)]
+jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && getCurrentPawnColumn() == 3 && isLegalJump(dir)]
+```
+14:  
+15:  
+16:  
+17:  
+18:  
 ## Description of the State Machine 
 - Describe the behaviour of the state machine 
 - Document any extra method that we introduce for guards and actions 
