@@ -221,5 +221,4 @@ jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && getCurrentPawnColumn() <= 6 && isLegalJump(dir)]
 ```
 ## Description of the State Machine 
-- Describe the behaviour of the state machine 
-- Document any extra method that we introduce for guards and actions 
+The state machine for the pawnState is split in 2 parallel state machines. The first state machine deals with the vertical (North to South) movement and the other deals with the horizontal (West to East) movement.
