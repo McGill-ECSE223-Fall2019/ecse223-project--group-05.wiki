@@ -20,6 +20,14 @@ from the command line.
 ## State Machine Model
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/25388214/69014515-25d9ee00-0959-11ea-881d-5ba54d1e61f4.jpg)
 We designed a parallel state machine to combine the concurrent perspective of a move along a row and a move along a column. The two orthogonal regions are RowState and ColumnState. Each pawn has its own state machine. Due to the large number of guards per transition, we decided to label every transition with a letter or number. The transitions in the RowState region are labeled with letters and the transitions in the ColumnState region with numbers. The legend for the guards is shown below. 
+## Description of the State Machine 
+The state machine for the pawnState is split between 2 parallel state machines. When a player decides to move on the board, the state of the parallel state machines only update according to the direction of the movement. The rowState state machine only updates on vertical (North to South) movement and the columnState state machine only updates on horizontal (West to East) movement. Both state machines have similar functionality. There are states for when the player is near a border, states for when the player is at the border and states for when the player is not near a border (more than 1 tiles away). 
+1. When a player is in the in-between states and makes a stepmove (1 tile), they can either remain in the in-between state or enter a near-border state; while a jumpmove (2 tiles) can also remain in the in-between state, it can also enter a near-border state and a on-border state. 
+2. When a player is in the near-border state and makes a stepmove they can either enter the on-border state or to the in-between; however a jumpmove in one of the directions is illegal as they would end up outside the board, therefore they can only jumpmove to the in-between state. 
+3. When a player is in the on-border state, the stepmove and jumpmove in one of the directions are illegal and the player can only stepmove to a near-border state or jumpmove to the in-between state.
+
+The initial state of the vertical movement depends on whether or not the player is black of white. The white player starts on the south-most row, therefore they start in the OnSouthBorder state, while the black player starts in the north-most row, therefore they start in the OnNorthBorder state. 
+
 ### Legend 
 #### RowState
 A: InitialVerticalState -> OnNorthBorder
@@ -220,10 +228,3 @@ move(MoveDirection dir) [dir == MoveDirection.West && getCurrentPawnColumn() >= 
 jump(MoveDirection dir) [(dir == MoveDirection.NorthWest || dir == MoveDirection.SouthWest) && getCurrentPawnColumn() >= 4 && isLegalJump(dir)]
 jump(MoveDirection dir) [(dir == MoveDirection.NorthEast || dir == MoveDirection.SouthEast) && getCurrentPawnColumn() <= 6 && isLegalJump(dir)]
 ```
-## Description of the State Machine 
-The state machine for the pawnState is split between 2 parallel state machines. When a player decides to move on the board, the state of the parallel state machines only update according to the direction of the movement. The rowState state machine only updates on vertical (North to South) movement and the columnState state machine only updates on horizontal (West to East) movement. Both state machines have similar functionality. There are states for when the player is near a border, states for when the player is at the border and states for when the player is not near a border (more than 1 tiles away). 
-1. When a player is in the in-between states and makes a stepmove (1 tile), they can either remain in the in-between state or enter a near-border state; while a jumpmove (2 tiles) can also remain in the in-between state, it can also enter a near-border state and a on-border state. 
-2. When a player is in the near-border state and makes a stepmove they can either enter the on-border state or to the in-between; however a jumpmove in one of the directions is illegal as they would end up outside the board, therefore they can only jumpmove to the in-between state. 
-3. When a player is in the on-border state, the stepmove and jumpmove in one of the directions are illegal and the player can only stepmove to a near-border state or jumpmove to the in-between state.
-
-The initial state of the vertical movement depends on whether or not the player is black of white. The white player starts on the south-most row, therefore they start in the OnSouthBorder state, while the black player starts in the north-most row, therefore they start in the OnNorthBorder state. 
