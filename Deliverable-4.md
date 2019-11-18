@@ -225,4 +225,5 @@ The state machine for the pawnState is split between 2 parallel state machines. 
 1. When a player is in the in-between states and makes a stepmove (1 tile), they can either remain in the in-between state or enter a near-border state; while a jumpmove (2 tiles) can also remain in the in-between state, it can also enter a near-border state and a on-border state. 
 2. When a player is in the near-border state and makes a stepmove they can either enter the on-border state or to the in-between; however a jumpmove in one of the directions is illegal as they would end up outside the board, therefore they can only jumpmove to the in-between state. 
 3. When a player is in the on-border state, the stepmove and jumpmove in one of the directions are illegal and the player can only stepmove to a near-border state or jumpmove to the in-between state.
+
 The initial state of the vertical movement depends on whether or not the player is black of white. The white player starts on the south-most row, therefore they start in the OnSouthBorder state, while the black player starts in the north-most row, therefore they start in the OnNorthBorder state. 
