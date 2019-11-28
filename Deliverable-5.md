@@ -25,6 +25,5 @@ from the command line.
 
 ### Gradle Build 
 
-## Aesthetics 
+### Aesthetics 
 
-### 
