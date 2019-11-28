@@ -23,4 +23,8 @@ from the command line.
 
 ### JavaFx 
 
+### Gradle Build 
+
+## Aesthetics 
+
 ### 
