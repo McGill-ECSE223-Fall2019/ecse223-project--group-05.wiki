@@ -23,7 +23,15 @@ from the command line.
 
 ### JavaFx 
 
-### Gradle Build 
+
+### Gradle Build
+The gradle.build file was modified in order to incorporate our JavaFx GUI. A javaFx gradle plugin was used. It can be found here: https://github.com/openjfx/javafx-gradle-plugin
+
+Due to this plugin, which only runs on java 11+, our environments needed to be updated accordingly. Once this was done, simply calling the gradle task run by:
+```
+./gradlew run
+```
+ this launched the app from the command line.
 
 ### Aesthetics 
 
