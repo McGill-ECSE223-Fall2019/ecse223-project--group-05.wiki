@@ -1,8 +1,8 @@
-<img width=400 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/sprint5-documentation_photos/src/main/resources/logo_black.png?raw=true">
+<img width=400 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/dev/src/main/resources/UIDocumentation/logo_black.png?raw=true">
 
 # ECSE 223 Fall 2019 Team 5  🎲 
 <p style="center">
-  <img src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/sprint5-documentation_photos/src/main/resources/Picture2.png?raw=true">
+  <img src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/dev/src/main/resources/UIDocumentation/Picture2.png?raw=true">
 </p>
 
 ## Team Members
