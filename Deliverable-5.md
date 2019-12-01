@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/master/src/main/resources/logo.png?raw=true"></p>  
+<p align="center"><img src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/sprint5-documentation_photos/src/main/resources/logo_black.png?raw=true"></p>  
 
 ## Requirements 
 1. Implementation of the remaining features 
@@ -69,8 +69,8 @@ Below this sentence, we display the actual textures used in our project:  <br>
   </tr>
   <tr>
     <td><img width=220 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/master/src/main/resources/textures/tile_main.png?raw=true"> <br><sub>drawn by Edwin</sub></td>
-    <td><img width=220 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/master/src/main/resources/logo.png?raw=true"> <br><sub>drawn by Thaoms</sub></td>
-    <td><img width=220 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/master/src/main/resources/logo_icon.png?raw=true"> <br><sub>drawn by Thomas</sub></td>
+    <td><img width=220 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/sprint5-documentation_photos/src/main/resources/logo_black.png?raw=true"> <br><sub>drawn by Thomas<br>The black portions are white in-game, <br> but black here for legibility.</sub></td>
+    <td><img width=220 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/sprint5-documentation_photos/src/main/resources/logo_icon_black.png?raw=true"> <br><sub>drawn by Thomas<br>The black portions are white in-game, <br> but black here for legibility.</sub></td>
     <td><img width=220 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/master/src/main/resources/textures/color_palette.png?raw=true"> <br><sub>colorpalette used by Edwin</sub></td>
   </tr>
   <tr>
