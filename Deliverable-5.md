@@ -1,4 +1,4 @@
-<p align="center"><img src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/sprint5-documentation_photos/src/main/resources/logo_black.png?raw=true"></p>  
+<p align="center"><img src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/dev/src/main/resources/UIDocumentation/logo_black.png?raw=true"></p>  
 
 ## Requirements 
 1. Implementation of the remaining features 
@@ -20,7 +20,7 @@ We made use of JavaFx to design the GUI. The Java SE Development Kit 11 has to b
 ./gradlew run 
 ```
 from the command line.  
-<img src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/sprint5-documentation_photos/src/main/resources/Picture3.png?raw=true">  
+<img src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/dev/src/main/resources/UIDocumentation/Picture3.png?raw=true">  
 
 ## Bonus Features 
 
@@ -69,8 +69,8 @@ Below this sentence, we display the actual textures used in our project:  <br>
   </tr>
   <tr>
     <td><img width=220 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/master/src/main/resources/textures/tile_main.png?raw=true"> <br><sub>drawn by Edwin</sub></td>
-    <td><img width=220 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/sprint5-documentation_photos/src/main/resources/logo_black.png?raw=true"> <br><sub>drawn by Thomas.<br>The black portions<br> are white in-game,<br> but black here for<br>legibility.</sub></td>
-    <td><img width=220 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/sprint5-documentation_photos/src/main/resources/logo_icon_black.png?raw=true"> <br><sub>drawn by Thomas.<br>The black portions<br> are white in-game,<br> but black here for<br>legibility.</sub></td>
+    <td><img width=220 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/dev/src/main/resources/UIDocumentation/logo_black.png?raw=true"> <br><sub>drawn by Thomas.<br>The black portions<br> are white in-game,<br> but black here for<br>legibility.</sub></td>
+    <td><img width=220 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/dev/src/main/resources/UIDocumentation/logo_icon_black.png?raw=true"> <br><sub>drawn by Thomas.<br>The black portions<br> are white in-game,<br> but black here for<br>legibility.</sub></td>
     <td><img width=220 src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/master/src/main/resources/textures/color_palette.png?raw=true"> <br><sub>colorpalette used by Edwin</sub></td>
   </tr>
   <tr>
