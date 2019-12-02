@@ -25,7 +25,7 @@ from the command line.
 ## Bonus Features 
 
 ### JavaFx 
-
+We chose to use JavaFX over Java Swing and Java 2D in order to have more control over the GUI layout. JavaFX's accompanying application, SceneBuilder, plays the same role as Java Swing's WindowBuilder. Using these tools, which are widely used to produce professional java applications, we were able to build an application with an appealing layout and visual scheme.
 
 ### Gradle Build
 The gradle.build file was modified in order to incorporate our JavaFx GUI. A javaFx gradle plugin was used. It can be found here: https://github.com/openjfx/javafx-gradle-plugin
