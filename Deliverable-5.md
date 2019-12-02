@@ -38,8 +38,8 @@ Due to this plugin, which only runs on java 11+, our environments needed to be u
 
 ### Aesthetics 
 We invested a significant amount of time to make our project aesthetically pleasing. Our Blue and Gold colour scheme, inspired by the video game League of Legends, reduces contrast while still letting visual features pop out. This makes for a User Interface that is easier to look at than a black-and-white alternative. In addition to creating textures for our application, our application has no Windows border about it, giving the application a very clean and self-contained appearance.  
-<p align="center"><img src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/dev/src/main/resources/Picture4.png?raw=true"> </p>  
-<p align="center"><img src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/dev/src/main/resources/Picture5.png?raw=true"> </p>  
+<p align="center"><img src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/master/src/main/resources/Picture4.png?raw=true"> </p>  
+<p align="center"><img src="https://github.com/McGill-ECSE223-Fall2019/ecse223-project--group-05/blob/master/src/main/resources/Picture5.png?raw=true"> </p>  
 Our project has and makes use of textures for tiles, pawns, walls, and application window buttons. These are all kept in our project's subdirectories, namely /src/main/resources/. We also have additional .gif files in /src/main/resources/textures/reportFinalResult/ used to add a bit of fun into our project's end screen; and finally, the file /src/main/resources/textures/color_palette.png was used to ensure that colours used in our project was unified all the way through.  
 Below this sentence, we display the actual textures used in our project:  <br>
 <table style="width:100%">
